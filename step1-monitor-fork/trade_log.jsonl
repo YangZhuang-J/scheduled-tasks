@@ -4,3 +4,5 @@
 {"date": "2026-11-23", "index": "沪深300", "action": "buy", "amount": 30.0, "price": 3958.294, "shares": 0.0076, "rung": null}
 {"date": "2026-11-30", "index": "中证500", "action": "buy", "amount": 10.0, "price": 6572.734, "shares": 0.0015, "rung": null}
 {"date": "2026-11-30", "index": "沪深300", "action": "buy", "amount": 30.0, "price": 4114.317, "shares": 0.0073, "rung": null}
+{"date": "2026-12-07", "index": "中证500", "action": "buy", "amount": 10.0, "price": 6354.942, "shares": 0.0016, "rung": null}
+{"date": "2026-12-07", "index": "沪深300", "action": "buy", "amount": 30.0, "price": 3994.11, "shares": 0.0075, "rung": null}
